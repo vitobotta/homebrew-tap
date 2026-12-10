@@ -1,7 +1,7 @@
 class HetznerK3s < Formula
   desc 'This is a CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud using the lightweight Kubernetes distribution k3s from Rancher.'
   homepage 'https://github.com/vitobotta/hetzner-k3s'
-  version '2.24.0'
+  version '2.25.0'
   license 'MIT'
 
   depends_on "libevent"
@@ -13,16 +13,16 @@ class HetznerK3s < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.24.0/hetzner-k3s-macos-arm64', using: :curl
-      sha256 'ee1ab7828eb5f347e5c8c6312059cc53c766efbd62b8b8a34eb7d1688a4d7cea'
+      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.25.0/hetzner-k3s-macos-arm64', using: :curl
+      sha256 'e90760149cf9697065f92d37e348dbdf8973e9b4b3e9319ed5023b771857b853'
 
       def install
         bin.install 'hetzner-k3s-macos-arm64' => 'hetzner-k3s'
       end
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.24.0/hetzner-k3s-macos-amd64', using: :curl
-      sha256 'd19107c065aff1d89e8ec9dfad74e6628e38100c69294753a4c909e1e37f5fc7'
+      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.25.0/hetzner-k3s-macos-amd64', using: :curl
+      sha256 '081d1c3e162726bd76c2738e3ff62af52d3db910da664c5561f6c671a710b2c7'
 
       def install
         bin.install 'hetzner-k3s-macos-amd64' => 'hetzner-k3s'
@@ -32,16 +32,16 @@ class HetznerK3s < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.24.0/hetzner-k3s-linux-arm64', using: :curl
-      sha256 '61684ed84a4bdd216af445ff1fad1ad9568ce26b7151ef6d3a66319226543267'
+      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.25.0/hetzner-k3s-linux-arm64', using: :curl
+      sha256 'ef77d97e048563def291de61dd45b1da14294fec404fab182bfa40515e83a9fe'
 
       def install
         bin.install 'hetzner-k3s-linux-arm64' => 'hetzner-k3s'
       end
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.24.0/hetzner-k3s-linux-amd64', using: :curl
-      sha256 '04d9c323421914b43474779fb4127ba0a5a4da219232016302301a3cefd31d9b'
+      url 'https://github.com/vitobotta/hetzner-k3s/releases/download/v2.25.0/hetzner-k3s-linux-amd64', using: :curl
+      sha256 '0f1ab5939980e453dd03aaa6d25be615cf56f45fb4899bcb76892243c74309f2'
 
       def install
         bin.install 'hetzner-k3s-linux-amd64' => 'hetzner-k3s'
